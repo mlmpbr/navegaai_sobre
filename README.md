@@ -1,4 +1,4 @@
-# 🌊 Portal NAVEGANTES
+# 🌊 Repositório do NAVEGANTES AI
 
 > Interface central e Hub de acesso para os projetos FALA NAVEGA e NAVEGANTES AI.
 
