@@ -1,0 +1,15 @@
+# Ambientes e Senhas
+.env
+*.json
+keys/
+secrets/
+
+# Bases de Dados e Cache (Não subir os CSVs gigantes para o GitHub)
+dados_cache/
+*.csv
+*.xlsx
+
+# Arquivos de sistema e Python
+__pycache__/
+*.pyc
+.DS_Store
